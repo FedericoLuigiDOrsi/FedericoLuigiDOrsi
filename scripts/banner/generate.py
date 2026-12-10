@@ -27,13 +27,11 @@ PAD = 20
 
 INFO = [
     ("Subject", "Federico D'Orsi"),
-    ("Role", "Builder — AI systems & automation"),
-    ("Founded", "DirtyTag"),
-    ("Building", "MAAT @ Dedalo"),
-    ("Also", "Second Brain — personal AI OS"),
-    ("Toolchain", "Claude Code · n8n"),
-    ("Core.Lang", "Python · TypeScript"),
-    ("Grid.Instagram", "@DIRTY_TAG"),
+    ("Role", "Business Process Transformation | AI & Automation"),
+    ("Founded", "DirtyTag · @DIRTY_TAG"),
+    ("Building", "Second Brain, personal AI system"),
+    ("Toolchain", "n8n · Airtable · Claude Code"),
+    ("Core.Lang", "Python · JavaScript"),
     ("Grid.GitHub", "FedericoLuigiDOrsi"),
 ]
 
