@@ -14,12 +14,12 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
 # (axis label, 0-10 self rating)
 SKILLS = [
-    ("Automation (n8n)", 9),
-    ("AI Agents", 9),
-    ("Backend / Python", 8),
-    ("Product & Systems", 8),
-    ("Business Ops", 7),
-    ("Frontend", 6),
+    ("Analisi dei processi", 8),
+    ("Automazione (n8n)", 8),
+    ("Agenti AI e supervisione", 8),
+    ("Dati (Airtable)", 7),
+    ("Prodotti digitali", 6),
+    ("Frontend e design", 5),
 ]
 
 WIDTH = 680

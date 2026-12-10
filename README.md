@@ -44,11 +44,12 @@ Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migl
 
 ### Strumenti
 
-![Skills](https://skillicons.dev/icons?i=python,typescript,javascript,nextjs,react,github,notion,obsidian)
+![Skills](https://skillicons.dev/icons?i=python,javascript,github,notion,obsidian)
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat&logo=airtable&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logoColor=white)
 
 ---
 
