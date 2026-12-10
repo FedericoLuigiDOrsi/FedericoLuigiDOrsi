@@ -15,21 +15,25 @@
 
 </div>
 
-### Currently building
+### Federico Luigi D'Orsi
 
-- 🏷️ **DirtyTag** — resale vintage fashion, and the system (pricing, automations, catalog) that runs it
-- 🧭 **MAAT** @ Dedalo — commerce operations product, building it with a small team
-- 🧠 **Second Brain** — my own personal AI OS: multi-agent orchestration on top of an Obsidian vault
-- 🌐 **Civilia** — open source showcase, and the other side projects I keep shipping for fun
+**Business Process Transformation | AI & Automation**
 
-### Activity
+Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migliorino la vita delle persone e contribuiscano positivamente alla società. Riprogetto processi manuali con dati, automazione e intelligenza artificiale, partendo da chi quei processi li vive ogni giorno.
+
+### In costruzione
+
+- 🏷️ **DirtyTag**: rivendita di abbigliamento second-hand. Ho riprogettato processi interamente manuali e costruito un sistema di dati, automazione e AI che ha ridotto il tempo di lavorazione per capo da 15-25 minuti a circa 90 secondi.
+- 🧠 **Second Brain**: sistema personale per gestire conoscenza e lavoro, con vault Obsidian, agenti AI e automazioni..
+
+### Attività
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FedericoLuigiDOrsi/FedericoLuigiDOrsi/output/github-contribution-grid-snake-dark.svg" />
   <img alt="contribution snake animation" src="https://raw.githubusercontent.com/FedericoLuigiDOrsi/FedericoLuigiDOrsi/output/github-contribution-grid-snake.svg" />
 </picture>
 
-### Skills
+### Competenze
 
 <!-- Self-hosted — scripts/skills_radar.py, no third-party rendering service -->
 <picture>
@@ -38,7 +42,7 @@
   <img src="assets/radar-dark.svg" alt="self-rated skills radar chart" />
 </picture>
 
-### Stack
+### Strumenti
 
 ![Skills](https://skillicons.dev/icons?i=python,typescript,javascript,nextjs,react,github,notion,obsidian)
 
@@ -50,6 +54,6 @@
 
 <div align="center">
 
-📷 [@DIRTY_TAG](https://instagram.com/DIRTY_TAG) · ✉️ [federicodorsi07@gmail.com](mailto:federicodorsi07@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/federicodorsi) · ✉️ [federico.l.dorsi@gmail.com](mailto:federico.l.dorsi@gmail.com) · 📷 [@DIRTY_TAG](https://instagram.com/DIRTY_TAG) (DirtyTag)
 
 </div>
