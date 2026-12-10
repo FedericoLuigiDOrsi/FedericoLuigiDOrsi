@@ -24,7 +24,7 @@ Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migl
 ### In costruzione
 
 - 🏷️ **DirtyTag**: rivendita di abbigliamento second-hand. Ho riprogettato processi interamente manuali e costruito un sistema di dati, automazione e AI che ha ridotto il tempo di lavorazione per capo da 15-25 minuti a circa 90 secondi.
-- 🧠 **Second Brain**: sistema personale per gestire conoscenza e lavoro, con vault Obsidian, agenti AI e automazioni..
+- 🧠 **Second Brain**: sistema personale per gestire conoscenza e lavoro, con vault Obsidian, agenti AI e automazioni.
 
 ### Attività
 
