@@ -136,14 +136,48 @@ def tile(c, p, x, y, w, h):
     return o
 
 
-def board(c):
-    pos = [(40,40,500,300),(560,40,320,300),(900,40,260,300),(40,360,420,300),(480,360,680,300)]
-    return c.svg(700, "".join(tile(c, p, *g) for p, g in zip(BOARD, pos)))
+SLUG = {"dirtytag-automation": ("dirtytag", "https://github.com/FedericoLuigiDOrsi/dirtytag-automation"),
+        "Madeira": ("madeira", "https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase"),
+        "Civilia": ("civilia", "https://github.com/FedericoLuigiDOrsi/civilia-globe"),
+        "palazzo-second-brain": ("palazzo", "https://github.com/FedericoLuigiDOrsi/palazzo-second-brain"),
+        "Invito di matrimonio": ("matrimonio", "https://github.com/FedericoLuigiDOrsi/wedding-invitation")}
+SIZES = {"dirtytag": (500, 300), "madeira": (320, 300), "civilia": (260, 300), "palazzo": (420, 300), "matrimonio": (680, 300)}
+ROWS_B = [["dirtytag", "madeira", "civilia"], ["palazzo", "matrimonio"]]
+
+
+def board_tiles(c, mode):
+    """Una SVG per tessera, così ogni tessera si può avvolgere in un link nel README."""
+    for p in BOARD:
+        slug = SLUG[p[0]][0]; w, h = SIZES[slug]
+        body = tile(c, p, 0.5, 0.5, w - 1, h - 1)
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
+               f'<style>{c.css}</style>{body}</svg>')
+        (OUT / f"board-{slug}-{mode}.svg").write_text(svg)
+
+
+def board_readme():
+    out = []
+    for row in ROWS_B:
+        tot = sum(SIZES[s][0] for s in row)
+        imgs = []
+        for s in row:
+            url = [v[1] for v in SLUG.values() if v[0] == s][0]
+            name = [k for k, v in SLUG.items() if v[0] == s][0]
+            pct = round(SIZES[s][0] / tot * 97, 1)
+            imgs.append(f'<a href="{url}"><picture>'
+                        f'<source media="(prefers-color-scheme: dark)" srcset="assets/board-{s}-dark.svg" />'
+                        f'<source media="(prefers-color-scheme: light)" srcset="assets/board-{s}-light.svg" />'
+                        f'<img src="assets/board-{s}-dark.svg" width="{pct}%" alt="{name}" /></picture></a>')
+        out.append("<p>" + "\n".join(imgs) + "</p>")
+    return "\n\n".join(out)
 
 
 for mode, alt in (("dark", False), ("light", True)):
     c = kit.Ctx("dirtytag", alt=alt)
     (OUT / f"hero-{mode}.svg").write_text(hero(c))
     (OUT / f"matrix-{mode}.svg").write_text(matrix(c))
-    (OUT / f"board-{mode}.svg").write_text(board(c))
+    board_tiles(c, mode)
 print("ok")
+
+if os.environ.get("PRINT_BOARD_README"):
+    print(board_readme())

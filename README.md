@@ -12,13 +12,12 @@ Ingegnere gestionale. Vendo vestiti second-hand con **DirtyTag** e nel frattempo
 
 ## Cosa ho costruito
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg" />
-  <img src="assets/board-dark.svg" alt="Board dei progetti: dirtytag-automation, Madeira, Civilia, palazzo-second-brain, invito di matrimonio" />
-</picture>
+<p><a href="https://github.com/FedericoLuigiDOrsi/dirtytag-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-dirtytag-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/board-dirtytag-light.svg" /><img src="assets/board-dirtytag-dark.svg" width="44.9%" alt="dirtytag-automation" /></picture></a>
+<a href="https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-madeira-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/board-madeira-light.svg" /><img src="assets/board-madeira-dark.svg" width="28.7%" alt="Madeira" /></picture></a>
+<a href="https://github.com/FedericoLuigiDOrsi/civilia-globe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-civilia-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/board-civilia-light.svg" /><img src="assets/board-civilia-dark.svg" width="23.4%" alt="Civilia" /></picture></a></p>
 
-[dirtytag-automation](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) · [Madeira](https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase) · [Civilia](https://github.com/FedericoLuigiDOrsi/civilia-globe) · [palazzo-second-brain](https://github.com/FedericoLuigiDOrsi/palazzo-second-brain) · [invito di matrimonio](https://github.com/FedericoLuigiDOrsi/wedding-invitation)
+<p><a href="https://github.com/FedericoLuigiDOrsi/palazzo-second-brain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-palazzo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/board-palazzo-light.svg" /><img src="assets/board-palazzo-dark.svg" width="37.0%" alt="palazzo-second-brain" /></picture></a>
+<a href="https://github.com/FedericoLuigiDOrsi/wedding-invitation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/board-matrimonio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/board-matrimonio-light.svg" /><img src="assets/board-matrimonio-dark.svg" width="60.0%" alt="Invito di matrimonio" /></picture></a></p>
 
 ## Attività
 
