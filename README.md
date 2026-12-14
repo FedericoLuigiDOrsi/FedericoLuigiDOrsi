@@ -26,17 +26,14 @@ Ingegnere gestionale. Vendo vestiti second-hand con **DirtyTag** e nel frattempo
   <img alt="Il serpentino mangia i miei contributi" src="https://raw.githubusercontent.com/FedericoLuigiDOrsi/FedericoLuigiDOrsi/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## Strumenti
+## Competenze
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/matrix-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/matrix-light.svg" />
-  <img src="assets/matrix-dark.svg" alt="Strumenti usati per progetto" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg" />
+  <img src="assets/skills-dark.svg" alt="Competenze, autovalutate su tre livelli: ogni giorno, costruisco, sto imparando" />
 </picture>
 
-## Zona chill
-
-<!-- SCACCHI: partita giocabile via issue (GitHub Action). Da attivare dopo l'ok di Fè. -->
-<!-- SPOTIFY: cosa sto ascoltando (funzione Vercel). Da attivare dopo che Fè crea l'app Spotify. -->
+---
 
 [LinkedIn](https://www.linkedin.com/in/federicodorsi) · [federico.l.dorsi@gmail.com](mailto:federico.l.dorsi@gmail.com) · [@DIRTY_TAG su Instagram](https://instagram.com/DIRTY_TAG)

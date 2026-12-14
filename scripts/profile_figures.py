@@ -17,17 +17,18 @@ GRID, CELL, H = 30, 10, 440
 # Saluti che ruotano nell'hero (solo caratteri latini: il subset dei font del kit non ha altro)
 PHRASES = ["Ciao Hermano", "Hello", "Uè", "Hola", "Bonjour", "Hallo", "Olá", "Aloha", "Merhaba", "Hej", "Witaj", "Salve"]
 
-COLS = ["DirtyTag", "Civilia", "Madeira", "Matrimonio", "Second Brain"]
-# (strumento, riga, celle). DA VERIFICARE con Fè prima di pubblicare.
-ROWS = [
-    ("n8n", "il collante, anche quando non servirebbe", {0, 4}),
-    ("Airtable", "il database che non sembra un database", {0, 2, 3}),
-    ("Claude", "il collega che non dorme", {0, 2, 4}),
-    ("JavaScript", "quando il no-code finisce", {1, 2, 3}),
-    ("Python", "script piccoli, uno scopo ciascuno", {4}),
-    ("Vercel", "dove vive quello che mostro", {2, 3}),
-    ("Obsidian", "la testa, ma con i link", {4}),
+# (competenza, livello 3=ogni giorno 2=costruisco 1=sto imparando, nota onesta)
+SKILLS = [
+    ("Processi e operations", 3, "Riprogetto un flusso manuale partendo da chi lo fa, e misuro il prima e il dopo."),
+    ("n8n e automazioni", 3, "Workflow in produzione su DirtyTag. So farli girare, non ancora a prova di tutto."),
+    ("Airtable come database", 3, "Modelli dati, relazioni, viste. Oltre una certa scala non è il posto giusto."),
+    ("Claude e gli agenti", 3, "Prompt, skill, agenti a turni con permessi stretti. Sbagliano: tutto passa da me."),
+    ("Python", 2, "Script piccoli e generatori, uno scopo ciascuno. Non sono uno sviluppatore."),
+    ("JavaScript, React, Next.js", 2, "Web app e animazioni, con l'AI accanto. Niente test sistematici, non sono full-stack."),
+    ("Dati e stime", 2, "Misuro e dichiaro le stime come stime, come i 90 secondi per capo."),
+    ("Design visivo", 1, "SVG, palette, un motivo per progetto. Ci arrivo per tentativi, non per formazione."),
 ]
+LEVEL = {3: "ogni giorno", 2: "costruisco", 1: "sto imparando"}
 
 
 def dots():
@@ -65,24 +66,22 @@ def hero(c):
     return c.svg(H, body)
 
 
-def matrix(c):
+def skills(c):
     t = c.t
-    left, cw, rh, top = 80, 150, 52, 150
-    h = top + rh * len(ROWS) + 90
-    b = c.text(80, 80, "Dove l'ho usato davvero", "head", 34, t["ink"])
-    for j, name in enumerate(COLS):
-        b += c.label(left + 300 + j * cw + cw / 2, 128, name, t["mute"], "middle")
-    for i, (tool, quip, used) in enumerate(ROWS):
+    top, rh = 120, 66
+    h = top + rh * len(SKILLS) + 70
+    o = c.text(80, 70, "Cosa so fare, onestamente", "head", 34, t["ink"])
+    for i, (name, lvl, note) in enumerate(SKILLS):
         y = top + i * rh
-        b += f'<line x1="80" y1="{y - 12}" x2="1120" y2="{y - 12}" stroke="{t["edge"]}"/>'
-        b += c.text(80, y + 14, tool, "head", 22, t["ink"])
-        b += c.text(80, y + 33, quip, "body", 12, t["mute"])
-        for j in range(len(COLS)):
-            cx = left + 300 + j * cw + cw / 2
-            b += (f'<circle cx="{cx}" cy="{y + 14}" r="9" fill="{t["acc"]}"/>' if j in used
-                  else f'<circle cx="{cx}" cy="{y + 14}" r="3" fill="{t["edge"]}"/>')
-    b += c.text(80, h - 30, "Pallino = c'è nel repo del progetto. Niente voti: se non l'ho usato, il pallino non c'è.", "body", 13, t["mute"])
-    return c.svg(h, b)
+        o += f'<line x1="80" y1="{y - 14}" x2="1120" y2="{y - 14}" stroke="{t["edge"]}"/>'
+        o += c.text(80, y + 14, name, "head", 22, t["ink"])
+        o += c.text(80, y + 38, note, "body", 12.5, t["mute"])
+        for k in range(3):
+            fill = t["acc"] if k < lvl else "none"
+            o += f'<circle cx="{830 + k * 28}" cy="{y + 8}" r="9" fill="{fill}" stroke="{t["acc"] if k < lvl else t["edge"]}" stroke-width="2"/>'
+        o += c.label(1120, y + 14, LEVEL[lvl], t["mute"], "end")
+    o += c.text(80, h - 28, "Autovalutazione, fatta con Claude a partire dal lavoro svolto insieme.", "body", 13, t["mute"])
+    return c.svg(h, o)
 
 
 BOARD = [
@@ -175,7 +174,7 @@ def board_readme():
 for mode, alt in (("dark", False), ("light", True)):
     c = kit.Ctx("dirtytag", alt=alt)
     (OUT / f"hero-{mode}.svg").write_text(hero(c))
-    (OUT / f"matrix-{mode}.svg").write_text(matrix(c))
+    (OUT / f"skills-{mode}.svg").write_text(skills(c))
     board_tiles(c, mode)
 print("ok")
 
