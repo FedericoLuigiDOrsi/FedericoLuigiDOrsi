@@ -23,8 +23,16 @@ Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migl
 
 ### In costruzione
 
-- 🏷️ **DirtyTag**: rivendita di abbigliamento second-hand. Ho riprogettato processi interamente manuali e costruito un sistema di dati, automazione e AI che ha ridotto il tempo di lavorazione per capo da 15-25 minuti a circa 90 secondi.
+- 🏷️ **DirtyTag**: rivendita di abbigliamento second-hand. Ho riprogettato processi interamente manuali e costruito un sistema di dati, automazione e AI che ha ridotto il lavoro manuale per capo da 15-25 minuti a circa 90 secondi (stima, foto escluse).
 - 🧠 **Second Brain**: sistema personale per gestire conoscenza e lavoro, con vault Obsidian, agenti AI e automazioni.
+
+### Progetti
+
+| Progetto | Cosa mostra |
+|---|---|
+| [**dirtytag-automation**](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) | Come funziona DirtyTag, scritto come una tesi: architettura, modello dati, operazioni in parallelo, dove uso l'AI e dove no, affidabilità, risultati con le fonti. Dentro, due workflow n8n veri presi dalla produzione e ripuliti: etichettatura dei capi con AI di visione su un vocabolario chiuso, e prezzi proposti ogni mattina con approvazione umana |
+| **Control Tower** (privato) | La web app interna dove approvo foto, testi e prezzi e controllo le automazioni. React e Next.js su Vercel, scritta con Claude Code |
+| **MAAT** (privato, con DEDALO) | Concept SaaS per chi rivende vintage di mestiere, in fase di validazione |
 
 ### Attività
 
