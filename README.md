@@ -8,9 +8,7 @@
 
 </div>
 
-Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migliorino la vita delle persone. Riprogetto processi manuali con dati, automazione e intelligenza artificiale, partendo da chi quei processi li vive ogni giorno.
-
-**DirtyTag** (rivendita di abbigliamento second-hand, la mia attività): ho riprogettato un processo interamente manuale e ridotto il lavoro per capo da 15-25 minuti a circa 90 secondi (stima, foto escluse).
+Ingegnere gestionale. Vendo vestiti second-hand con **DirtyTag** e nel frattempo costruisco sistemi con dati, automazione e AI. Il mio record: un capo che prima costava 15-25 minuti di lavoro ora ne costa circa 90 secondi (stima, foto escluse).
 
 ## Cosa ho costruito
 
