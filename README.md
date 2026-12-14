@@ -20,6 +20,13 @@ Ingegnere gestionale. Vendo vestiti second-hand con **DirtyTag** e nel frattempo
 
 [dirtytag-automation](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) · [Madeira](https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase) · [Civilia](https://github.com/FedericoLuigiDOrsi/civilia-globe) · [palazzo-second-brain](https://github.com/FedericoLuigiDOrsi/palazzo-second-brain) · [invito di matrimonio](https://github.com/FedericoLuigiDOrsi/wedding-invitation)
 
+## Attività
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FedericoLuigiDOrsi/FedericoLuigiDOrsi/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Il serpentino mangia i miei contributi" src="https://raw.githubusercontent.com/FedericoLuigiDOrsi/FedericoLuigiDOrsi/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Strumenti
 
 <picture>
