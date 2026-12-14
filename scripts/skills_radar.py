@@ -19,7 +19,7 @@ SKILLS = [
     ("Agenti AI e supervisione", 8),
     ("Dati (Airtable)", 7),
     ("Prodotti digitali", 6),
-    ("Frontend e design", 5),
+    ("Frontend e design", 7),
 ]
 
 WIDTH = 680

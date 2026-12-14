@@ -32,7 +32,9 @@ Ingegnere gestionale. Credo che innovare significhi costruire strumenti che migl
 |---|---|
 | [**dirtytag-automation**](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) | Come funziona DirtyTag, scritto come una tesi: architettura, modello dati, operazioni in parallelo, dove uso l'AI e dove no, affidabilità, risultati con le fonti. Dentro, due workflow n8n veri presi dalla produzione e ripuliti: etichettatura dei capi con AI di visione su un vocabolario chiuso, e prezzi proposti ogni mattina con approvazione umana |
 | **Control Tower** (privato) | La web app interna dove approvo foto, testi e prezzi e controllo le automazioni. React e Next.js su Vercel, scritta con Claude Code |
-| **MAAT** (privato, con DEDALO) | Concept SaaS per chi rivende vintage di mestiere, in fase di validazione |
+| **Civilia** (privato) | Un globo 3D dove si scorre il tempo e compaiono insieme i confini di tutti gli stati che esistevano in quell'anno, dal 3400 a.C. a oggi. La storia raccontata per istanti invece che popolo per popolo. Next.js e three.js su dati storici aperti |
+| **Planner di viaggio di gruppo** (privato) | Per una settimana di gruppo a Madeira: ognuno sceglie i posti dal telefono scorrendo delle card, un motore incrocia i voti e costruisce un piano equo giorno per giorno, zona per zona, in cui ognuno ritrova almeno uno dei suoi preferiti. React, mappe e Airtable come database |
+| **Invito digitale di matrimonio** (privato) | Una pagina da aprire su WhatsApp, con animazioni ricavate dall'invito cartaceo e le conferme di presenza degli ospiti. Colori campionati dalla carta, versione statica per chi disattiva le animazioni |
 
 ### Attività
 
