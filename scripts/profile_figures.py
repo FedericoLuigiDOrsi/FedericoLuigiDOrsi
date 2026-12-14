@@ -85,8 +85,65 @@ def matrix(c):
     return c.svg(h, b)
 
 
+BOARD = [
+ ("dirtytag-automation", ["Come funziona DirtyTag, scritto", "come una tesi: dati, automazione,", "dove uso l'AI e dove no."], "n8n · Airtable · Claude", "dots"),
+ ("Madeira", ["Un piano di gruppo in cui", "ognuno ritrova un suo posto,", "e un planner per i sentieri."], "React · Airtable · Vercel", "contour"),
+ ("Civilia", ["Un globo dove scorri il tempo", "e compaiono i confini", "di ogni epoca."], "Next.js · three.js", "globe"),
+ ("palazzo-second-brain", ["Vault Obsidian con agenti AI", "che lavorano a turni: ognuno", "ha un nome e un orario."], "Obsidian · Claude Code", "floors"),
+ ("Invito di matrimonio", ["Una pagina da aprire su", "WhatsApp, più il gestionale", "della coppia."], "JavaScript · Airtable", "seal"),
+]
+
+def motif(c, kind, x, y, w, h):
+    t = c.t; o = ""
+    if kind == "dots":
+        for i in range(int(w // 28)):
+            for j in range(int(h // 28)):
+                o += f'<circle cx="{x + 14 + i*28}" cy="{y + 14 + j*28}" r="2" fill="{t["edge"]}"/>'
+        o += f'<circle cx="{x + w*0.62:.0f}" cy="{y + h*0.5:.0f}" r="6" fill="{t["acc"]}"><animate attributeName="r" values="6;10;6" dur="2.4s" repeatCount="indefinite"/></circle>'
+    elif kind == "globe":
+        cx, cy, r = x + w/2, y + h/2, min(w, h)*0.42
+        o += (f'<g fill="none" stroke="{t["acc"]}" stroke-opacity=".45"><circle cx="{cx}" cy="{cy}" r="{r}"/>'
+              f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r*.35}"/><ellipse cx="{cx}" cy="{cy}" rx="{r*.35}" ry="{r}"/>'
+              f'<ellipse cx="{cx}" cy="{cy}" rx="{r*.7}" ry="{r}"/></g><circle cx="{cx + r*.4}" cy="{cy - r*.3}" r="5" fill="{t["acc"]}"/>')
+    elif kind == "contour":
+        for i in range(7):
+            yy = y + h - 10 - i*h/8
+            o += f'<path d="M{x},{yy} C{x+w*.3},{yy-40} {x+w*.6},{yy+30} {x+w},{yy-20}" fill="none" stroke="{t["edge"]}" stroke-width="2"/>'
+        o += (f'<path d="M{x+20},{y+h-20} C{x+w*.35},{y+h*.35} {x+w*.55},{y+h*.8} {x+w-20},{y+h*.2}" fill="none" stroke="{t["acc"]}" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>'
+              f'<circle cx="{x+w-20}" cy="{y+h*.2}" r="7" fill="{t["acc"]}"/>')
+    elif kind == "seal":
+        cx, cy = x + w/2, y + h/2
+        o += (f'<path d="M{x},{y+h*.15} L{cx},{cy+10} L{x+w},{y+h*.15}" fill="none" stroke="{t["edge"]}" stroke-width="2"/>'
+              f'<circle cx="{cx}" cy="{cy+10}" r="46" fill="{t["acc"]}"/><circle cx="{cx}" cy="{cy+10}" r="35" fill="none" stroke="{t["accInk"]}" stroke-opacity=".6"/>'
+              + c.text(cx, cy + 27, "&", "head", 40, t["accInk"], "middle"))
+    elif kind == "floors":
+        for i in range(5):
+            for k in range(int(w // 30)):
+                lit = (k + i) % 4 == 0
+                o += f'<circle cx="{x + 15 + k*30}" cy="{y + 14 + i*(h/5.4):.0f}" r="4" fill="{t["acc"] if (i==2 and k==3) else t["ink"]}" fill-opacity="{1 if (i==2 and k==3) else (0.8 if lit else 0.22)}"/>'
+    return o
+
+def tile(c, p, x, y, w, h):
+    t = c.t; name, lines, stack, kind = p
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{t["radius"]}" fill="{t["card"]}" stroke="{t["edge"]}"/>'
+    mh = h - 130
+    o += motif(c, kind, x + 20, y + 16, w - 40, mh - 16)
+    ty = y + h - 100
+    o += c.text(x + 24, ty, name, "head", 24, t["ink"])
+    for i, l in enumerate(lines):
+        o += c.text(x + 24, ty + 26 + i*18, l, "body", 12.5, t["mute"])
+    o += c.label(x + 24, y + h - 14, stack, t["acc"])
+    return o
+
+
+def board(c):
+    pos = [(40,40,500,300),(560,40,320,300),(900,40,260,300),(40,360,420,300),(480,360,680,300)]
+    return c.svg(700, "".join(tile(c, p, *g) for p, g in zip(BOARD, pos)))
+
+
 for mode, alt in (("dark", False), ("light", True)):
     c = kit.Ctx("dirtytag", alt=alt)
     (OUT / f"hero-{mode}.svg").write_text(hero(c))
     (OUT / f"matrix-{mode}.svg").write_text(matrix(c))
+    (OUT / f"board-{mode}.svg").write_text(board(c))
 print("ok")

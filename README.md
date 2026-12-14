@@ -12,13 +12,13 @@ Ingegnere gestionale. Vendo vestiti second-hand con **DirtyTag** e nel frattempo
 
 ## Cosa ho costruito
 
-| Progetto | Cosa dimostra | Stack |
-|---|---|---|
-| [dirtytag-automation](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) | Come funziona DirtyTag, scritto come una tesi: dati, automazione, dove uso l'AI e dove no. Dentro due workflow n8n veri, ripuliti. | n8n, Airtable, Claude |
-| [Madeira, due strumenti di viaggio](https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase) | Un piano di gruppo in cui ognuno ritrova almeno uno dei suoi posti preferiti, e un planner sentieri con punteggio di fattibilità. | React, Airtable, Vercel, Claude |
-| [Invito di matrimonio](https://github.com/FedericoLuigiDOrsi/wedding-invitation) | Una pagina da aprire su WhatsApp con le conferme degli ospiti, più il gestionale della coppia. Nomi e luoghi inventati. | JavaScript, Airtable, Vercel |
-| [Civilia](https://github.com/FedericoLuigiDOrsi/civilia-globe) | Un globo 3D dove scorri il tempo e compaiono i confini di tutti gli stati di quell'anno, dal 3400 a.C. a oggi. | Next.js, three.js |
-| [palazzo-second-brain](https://github.com/FedericoLuigiDOrsi/palazzo-second-brain) | Il mio sistema personale: vault Obsidian, agenti AI che lavorano a turni, automazioni. | Obsidian, Claude Code, Python |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg" />
+  <img src="assets/board-dark.svg" alt="Board dei progetti: dirtytag-automation, Madeira, Civilia, palazzo-second-brain, invito di matrimonio" />
+</picture>
+
+[dirtytag-automation](https://github.com/FedericoLuigiDOrsi/dirtytag-automation) · [Madeira](https://github.com/FedericoLuigiDOrsi/madeira-trip-planner-showcase) · [Civilia](https://github.com/FedericoLuigiDOrsi/civilia-globe) · [palazzo-second-brain](https://github.com/FedericoLuigiDOrsi/palazzo-second-brain) · [invito di matrimonio](https://github.com/FedericoLuigiDOrsi/wedding-invitation)
 
 ## Strumenti
 
