@@ -15,7 +15,7 @@ OUT = ROOT / "assets"
 GRID, CELL, H = 30, 10, 440
 
 # Saluti che ruotano nell'hero (solo caratteri latini: il subset dei font del kit non ha altro)
-PHRASES = ["Ciao", "Hello", "Uè", "Hola", "Bonjour", "Hallo", "Olá", "Aloha", "Merhaba", "Hej", "Witaj", "Salve"]
+PHRASES = ["Ciao Hermano", "Hello", "Uè", "Hola", "Bonjour", "Hallo", "Olá", "Aloha", "Merhaba", "Hej", "Witaj", "Salve"]
 
 COLS = ["DirtyTag", "Civilia", "Madeira", "Matrimonio", "Second Brain"]
 # (strumento, riga, celle). DA VERIFICARE con Fè prima di pubblicare.
